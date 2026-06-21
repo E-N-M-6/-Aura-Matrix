@@ -1,0 +1,1455 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+  <meta name="theme-color" content="#0F172A"/>
+  <meta name="apple-mobile-web-app-capable" content="yes"/>
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+  <meta name="apple-mobile-web-app-title" content="Aura Matrix"/>
+  <meta name="mobile-web-app-capable" content="yes"/>
+  <meta name="application-name" content="Aura Matrix"/>
+  
+  <title>عد تنازلي لعيد ميلادي | Aura Matrix</title>
+
+  <!-- Manifest للتثبيت -->
+  <link rel="manifest" href="data:application/json;base64,ewogICJuYW1lIjogIkF1cmEgTWF0cml4IiwKICAic2hvcnRfbmFtZSI6ICJBdXJhIiwKICAiZGVzY3JpcHRpb24iOiAiQWRkIHRvIEhvbWVzY3JlZW4iLAogICJzdGFydF91cmwiOiAiLiIsCiAgImRpc3BsYXkiOiAic3RhbmRhbG9uZSIsCiAgImJhY2tncm91bmRfY29sb3IiOiAiIzBGMTcyQSIsCiAgInRoZW1lX2NvbG9yIjogIiMwRjE3MkEiLAogICJpY29ucyI6IFsKICAgIHsKICAgICAgInNyYyI6ICJkYXRhOmltYWdlL3N2Zyt4bWwsJTNDc3ZnIHhtbG5zPSdodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2Zycgdmlld0JveD0nMCAwIDQyMCA1OTAnJTNFJTNDcGF0aCBkPSdNMTY1IDMxTDMzMSAzMUMzNDggMzEgMzU5IDQxIDM0OSA1N0wyMzUgMTg2TDMwMiAxODZDMzE0IDE4NiAzMjIgMTk2IDMxMiAyMDhMMTEyIDU1NUMxMDAgNTcxIDgzIDU1OCA5MiA1NDJMMTYxIDMxMEw5OSAzMTBDODcgMzEwIDc5IDMwMCA4OSAyODhMMTY1IDMxWicgZmlsbD0nJTIzOEI1Q0Y2Jy8lM0UlM0Mvc3ZnJTNFIiwKICAgICAgInNpemVzIjogIjUxMng1MTIiLAogICAgICAidHlwZSI6ICJpbWFnZS9zdmcreG1sIiwKICAgICAgInB1cnBvc2UiOiAiYW55IG1hc2thYmxlIgogICAgfSwKICAgIHsKICAgICAgInNyYyI6ICJkYXRhOmltYWdlL3N2Zyt4bWwsJTNDc3ZnIHhtbG5zPSdodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2Zycgdmlld0JveD0nMCAwIDQyMCA1OTAnIHdpZHRoPScxOTInIGhlaWdodD0nMTkyJyUzRSUzQ3BhdGggZD0nTTE2NSAzMUwzMzEgMzFDMzQ4IDMxIDM1OSA0MSAzNDkgNTdMMjM1IDE4NkwzMDIgMTg2QzMxNCAxODYgMzIyIDE5NiAzMTIgMjA4TDExMiA1NTVDMTAwIDU3MSA4MyA1NTggOTIgNTQyTDE2MSAzMTBMOTkgMzEwQzg3IDMxMCA3OSAzMDAgODkgMjg4TDE2NSAzMVonIGZpbGw9JyUyMzhCNUNGNicvJTNFJTNDL3N2ZyUzRSIsCiAgICAgICJzaXplcyI6ICIxOTJ4MTkyIiwKICAgICAgInR5cGUiOiAiaW1hZ2Uvc3ZnK3htbCIsCiAgICAgICJwdXJwb3NlIjogImFueSBtYXNrYWJsZSIKICAgIH0KICBdCn0=">
+
+  <!-- Icons للشاشة الرئيسية -->
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 590'%3E%3Cpath d='M165 31L331 31C348 31 359 41 349 57L235 186L302 186C314 186 322 196 312 208L112 555C100 571 83 558 92 542L161 310L99 310C87 310 79 300 89 288L165 31Z' fill='%238B5CF6'/%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 590'%3E%3Cpath d='M165 31L331 31C348 31 359 41 349 57L235 186L302 186C314 186 322 196 312 208L112 555C100 571 83 558 92 542L161 310L99 310C87 310 79 300 89 288L165 31Z' fill='%238B5CF6'/%3E%3C/svg%3E">
+
+  <script>
+    sessionStorage.setItem('babel-disable-warning', 'true');
+    var exports = {};
+    
+    // Service Worker للتثبيت
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('data:text/javascript;base64,' + btoa(`
+        self.addEventListener('install', function(e) {
+          e.waitUntil(
+            caches.open('aura-v1').then(function(cache) {
+              return cache.addAll([
+                './',
+                'https://cdn.jsdelivr.net/npm/react@18/umd/react.production.min.js',
+                'https://cdn.jsdelivr.net/npm/react-dom@18/umd/react-dom.production.min.js',
+                'https://cdn.jsdelivr.net/npm/@babel/standalone@7/babel.min.js',
+                'https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js'
+              ]);
+            })
+          );
+        });
+        self.addEventListener('fetch', function(e) {
+          e.respondWith(
+            caches.match(e.request).then(function(response) {
+              return response || fetch(e.request);
+            })
+          );
+        });
+      `));
+    }
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/react@18/umd/react.production.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/react-dom@18/umd/react-dom.production.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@babel/standalone@7/babel.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #F8FAFC; --bg2: #F1F5F9; --bg3: #E2E8F0; --bg4: #CBD5E1;
+      --brown: #8B5CF6; --dark: #7C3AED; --darker: #4C1D95; --darkest: #0F172A;
+      --text: #0F172A; --text2: #475569; --text3: #94A3B8;
+      --border: #E2E8F0; --border2: #CBD5E1; --white: #FFFFFF;
+      --today-accent: #E2E8F0;
+      --transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      font-size: 13px;
+      line-height: 1.5;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      -webkit-tap-highlight-color: transparent;
+      touch-action: manipulation;
+    }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: var(--bg2); }
+    ::-webkit-scrollbar-thumb { background: var(--bg4); border-radius: 3px; }
+    ::-webkit-scrollbar-thumb:hover { background: var(--brown); }
+
+    .app-shell {
+      max-width: 1680px;
+      margin: 0 auto;
+      padding: 16px;
+      width: 100%;
+      flex: 1;
+    }
+
+    .top-banner {
+      display: flex;
+      align-items: stretch;
+      gap: 12px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+    .banner-left {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      min-width: 220px;
+      flex: 0 0 220px;
+    }
+    .banner-charts {
+      display: flex;
+      flex: 1 1 0;
+      gap: 12px;
+      min-width: 0;
+      flex-wrap: wrap;
+    }
+    .banner-chart-box {
+      flex: 1 1 160px;
+      min-width: 0;
+      transition: var(--transition);
+    }
+    .banner-chart-box:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(15,23,42,0.04); }
+    .banner-stats {
+      flex: 0 0 200px;
+      min-width: 170px;
+    }
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: 0 1px 3px rgba(15,23,42,0.02);
+    }
+    .card-dark {
+      background: var(--darkest);
+      border-radius: 12px;
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 6px -1px rgba(15,23,42,0.1);
+      min-height: 120px;
+      height: 100%;
+    }
+    .card-muted {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+    }
+    .card-label {
+      font-size: 10px;
+      letter-spacing: 1.5px;
+      color: var(--text3);
+      font-weight: 600;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+    .title-logo-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      width: 100%;
+      justify-content: center;
+    }
+    .title-h1 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 24px;
+      color: var(--white);
+      letter-spacing: 0.5px;
+      line-height: 1.1;
+    }
+
+    .ai-companion-bar {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 20px;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      box-shadow: 0 2px 4px rgba(15,23,42,0.02);
+      flex-wrap: wrap;
+    }
+    .ai-avatar {
+      font-size: 22px;
+      background: var(--bg2);
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      animation: pulse 2s infinite;
+      flex-shrink: 0;
+    }
+    .ai-text-container {
+      flex: 1;
+      font-size: 14px;
+      color: var(--text);
+      font-weight: 500;
+      line-height: 1.5;
+      min-width: 180px;
+    }
+    .ai-text-container strong { color: var(--dark); font-weight: 600; }
+
+    .quote-container-text {
+      flex: 1.3;
+      border-right: 2px solid var(--brown);
+      padding-right: 20px;
+      margin-right: 10px;
+      direction: rtl;
+      text-align: right;
+      line-height: 1.4;
+      min-width: 200px;
+    }
+    .quote-label-title {
+      display: block;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--text3);
+      margin-bottom: 4px;
+      font-weight: 600;
+    }
+    .quote-body-content {
+      font-family: 'DM Serif Display', serif;
+      font-size: 18px;
+      color: var(--darker);
+      font-style: italic;
+    }
+
+    .counter-box {
+      background: var(--darkest);
+      border-radius: 12px;
+      padding: 10px 18px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: white;
+      box-shadow: 0 4px 6px -1px rgba(15,23,42,0.2);
+      flex-shrink: 0;
+      min-width: 140px;
+      justify-content: center;
+    }
+    .counter-box span {
+      font-size: 26px;
+      font-weight: 700;
+      font-family: 'DM Serif Display', serif;
+      color: #A78BFA;
+      letter-spacing: 1px;
+    }
+    .counter-box small {
+      font-size: 12px;
+      opacity: 0.8;
+      font-weight: 400;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.03); }
+      100% { transform: scale(1); }
+    }
+
+    .settings-select-wrap label {
+      display: block;
+      font-size: 9px;
+      letter-spacing: 1.5px;
+      color: var(--text3);
+      margin-bottom: 4px;
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+    .settings-select-wrap + .settings-select-wrap { margin-top: 10px; }
+    .settings-select-wrap select {
+      width: 100%;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 6px 10px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 12px;
+      color: var(--text);
+      cursor: pointer;
+      outline: none;
+      appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%2394A3B8'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: left 10px center;
+      padding-left: 28px;
+      transition: var(--transition);
+    }
+
+    .chart-canvas-wrap { position: relative; width: 100%; height: 110px; }
+    .donut-wrap { position: relative; width: 75px; height: 75px; margin: 8px auto 0; }
+    .donut-center {
+      position: absolute; inset: 0;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 13px; font-weight: 600; color: var(--dark);
+    }
+
+    .stat-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 6px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 11.5px;
+    }
+    .stat-label { color: var(--text2); }
+    .stat-val { font-weight: 600; color: var(--text); }
+
+    .tracker-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 1px 3px rgba(15,23,42,0.02);
+    }
+    .tracker-header {
+      background: var(--bg2);
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .tracker-header-label {
+      font-size: 10px;
+      letter-spacing: 1.5px;
+      color: var(--text2);
+      font-weight: 600;
+      flex: 1;
+    }
+    .add-btn {
+      background: var(--brown);
+      color: var(--white);
+      border: none;
+      border-radius: 6px;
+      padding: 6px 14px;
+      font-size: 11px;
+      cursor: pointer;
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 500;
+      transition: var(--transition);
+    }
+    .add-btn:hover { background: var(--dark); transform: scale(1.01); }
+
+    .table-scroll-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    table.tracker { width: 100%; border-collapse: collapse; font-size: 11px; min-width: 1050px; }
+    table.tracker th {
+      background: var(--bg2); padding: 8px 2px; text-align: center;
+      font-weight: 600; color: var(--text2); font-size: 10px; border-bottom: 1px solid var(--border);
+    }
+    table.tracker th.week-th { background: var(--bg2); font-size: 9px; letter-spacing: 0.5px; color: var(--text3); padding: 6px 2px; border-bottom: 1px solid var(--border); }
+    table.tracker tbody tr { border-bottom: 1px solid var(--border); transition: background 0.15s ease; }
+    table.tracker tbody tr:hover { background: var(--bg2); }
+    table.tracker tbody td { padding: 6px 2px; text-align: center; vertical-align: middle; }
+
+    .sticky-col {
+      position: sticky; left: 0; z-index: 2; background: var(--white);
+      box-shadow: 2px 0 5px rgba(15,23,42,0.03); text-align: right !important;
+      padding-right: 14px !important;
+      min-width: 180px; max-width: 220px;
+    }
+    tr:hover .sticky-col { background: var(--bg2); }
+    .today-highlight { background-color: var(--today-accent) !important; }
+    th.today-highlight { color: var(--dark) !important; font-weight: 700 !important; }
+
+    .habit-name-inner { display: flex; align-items: center; justify-content: space-between; gap: 4px; width: 100%; }
+    .habit-name-text { font-size: 12px; font-weight: 500; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 110px; }
+    .habit-goal-badge { font-size: 8.5px; background: var(--bg3); color: var(--text2); padding: 1px 4px; border-radius: 4px; font-weight: 600; }
+    .habit-actions-wrap { display: flex; align-items: center; gap: 4px; }
+    .action-icon-btn { background: none; border: none; color: var(--text3); cursor: pointer; font-size: 11px; opacity: 0; transition: var(--transition); }
+    tr:hover .action-icon-btn { opacity: 0.6; }
+    .action-icon-btn:hover { opacity: 1 !important; }
+    .action-icon-btn.del-btn:hover { color: #EF4444; }
+    .action-icon-btn.edit-btn:hover { color: var(--brown); }
+
+    .week-start-left { border-left: 1px solid var(--border) !important; }
+
+    .cb {
+      width: 18px; height: 18px; border: 1.5px solid var(--border2); border-radius: 4px;
+      cursor: pointer; display: inline-flex; align-items: center; justify-content: center;
+      background: var(--white); transition: var(--transition);
+      -webkit-tap-highlight-color: transparent;
+    }
+    .cb:hover { transform: scale(1.08); border-color: var(--brown); }
+    .cb.checked { background: var(--brown); border-color: var(--brown); }
+    .cb.checked::after {
+      content: ''; width: 4px; height: 8px; border: 2px solid var(--white);
+      border-top: none; border-left: none; transform: rotate(45deg) translateY(-1px); display: block;
+    }
+
+    .bottom-row { display: grid; grid-template-columns: 1fr 285px; gap: 12px; margin-bottom: 12px; }
+    .mood-section { background: var(--white); border: 1px solid var(--border); border-radius: 12px; padding: 16px; box-shadow: 0 1px 3px rgba(15,23,42,0.02); }
+    .mood-chart-wrap { position: relative; width: 100%; height: 160px; margin-top: 14px; }
+
+    .mood-target-selector {
+      display: flex; gap: 8px; margin-top: 10px; background: var(--bg3); padding: 4px; border-radius: 6px; width: fit-content;
+    }
+    .mood-target-btn {
+      background: transparent; border: none; padding: 4px 10px; font-size: 11px; font-weight: 600; cursor: pointer; border-radius: 4px; color: var(--text2); transition: var(--transition);
+    }
+    .mood-target-btn.active { background: var(--white); color: var(--darker); box-shadow: 0 1px 2px rgba(0,0,0,0.05); }
+
+    .mood-grid-selector {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(60px, 1fr)); gap: 8px;
+      margin-top: 8px; padding: 6px; background: var(--bg2); border-radius: 8px;
+    }
+    .mood-opt-btn {
+      background: var(--white); border: 1px solid var(--border); border-radius: 6px;
+      padding: 6px 4px; font-size: 11px; cursor: pointer; display: flex; flex-direction: column; align-items: center; transition: var(--transition);
+      -webkit-tap-highlight-color: transparent;
+    }
+    .mood-opt-btn.active { background: var(--brown); color: white; border-color: var(--brown); transform: scale(1.02); }
+
+    .top10-card { background: var(--white); border: 1px solid var(--border); border-radius: 12px; padding: 16px; box-shadow: 0 1px 3px rgba(15,23,42,0.02); }
+    .top10-row { display: flex; align-items: center; gap: 8px; padding: 6px 0; border-bottom: 1px solid var(--border); }
+    .top10-row:last-child { border-bottom: none; }
+    .rank-num { font-size: 10px; color: var(--text3); width: 14px; font-weight: 600; }
+    .top10-name { font-size: 11.5px; color: var(--text); flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .top10-pct { font-size: 11.5px; color: var(--brown); font-weight: 600; }
+    .top10-mini-bar { height: 4px; background: var(--bg2); border-radius: 2px; margin-top: 3px; overflow: hidden; }
+    .top10-mini-fill { height: 100%; background: var(--brown); border-radius: 2px; transition: width 0.4s ease; }
+
+    .toast-container {
+      position: fixed; top: 20px; right: 20px; z-index: 9999;
+      display: flex; flex-direction: column; gap: 8px; pointer-events: none;
+    }
+    .toast-item {
+      background: var(--darkest); color: var(--white); padding: 10px 16px;
+      border-radius: 8px; font-size: 12px; font-weight: 500;
+      box-shadow: 0 10px 15px -3px rgba(15,23,42,0.2);
+      animation: slideIn 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+      display: flex; align-items: center; gap: 8px; direction: rtl;
+    }
+    @keyframes slideIn {
+      from { transform: translateY(-20px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    .special-days-section { display: grid; grid-template-columns: 330px 1fr; gap: 12px; margin-top: 8px; margin-bottom: 24px; }
+    .journal-form { background: var(--white); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+    .form-input-box { margin-bottom: 10px; }
+    .form-input-box label { display: block; font-size: 9px; letter-spacing: 1px; color: var(--text2); margin-bottom: 4px; text-transform: uppercase; font-weight: 600; }
+    .form-input-box input, .form-input-box textarea {
+      width: 100%; background: var(--bg); border: 1px solid var(--border); border-radius: 6px;
+      padding: 8px 10px; font-family: 'DM Sans', sans-serif; font-size: 12px; color: var(--text); outline: none; transition: var(--transition);
+    }
+    .form-input-box input:focus, .form-input-box textarea:focus { border-color: var(--brown); background: var(--white); box-shadow: 0 0 0 2px rgba(139,92,246,0.06); }
+    .submit-journal-btn { width: 100%; background: var(--darkest); color: var(--white); border: none; border-radius: 6px; padding: 9px; font-size: 12px; font-weight: 500; cursor: pointer; transition: var(--transition); }
+    .submit-journal-btn:hover { background: var(--brown); transform: translateY(-1px); }
+
+    .memories-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; align-content: start; }
+    .memory-card { background: var(--white); border: 1px solid var(--border); border-right: 4px solid var(--brown); border-radius: 8px; padding: 12px 14px; position: relative; transition: var(--transition); box-shadow: 0 1px 2px rgba(15,23,42,0.01); }
+    .memory-card:hover { transform: translateY(-1px); box-shadow: 0 4px 6px -1px rgba(15,23,42,0.05); }
+    .memory-date-badge { font-size: 9px; font-weight: 600; color: var(--text3); letter-spacing: 0.5px; margin-bottom: 4px; }
+    .memory-status { font-size: 12px; font-weight: 600; color: var(--text); margin-bottom: 4px; }
+    .memory-setup { font-size: 11px; color: var(--text2); background: var(--bg2); padding: 4px 6px; border-radius: 4px; margin-bottom: 6px; display: inline-block; }
+    .memory-text { font-size: 11.5px; color: var(--text2); line-height: 1.4; font-style: italic; }
+    .del-mem-btn { position: absolute; top: 8px; left: 10px; background: none; border: none; color: var(--text3); cursor: pointer; font-size: 14px; opacity: 0.4; transition: var(--transition); }
+    .del-mem-btn:hover { opacity: 1; color: #EF4444; }
+
+    .premium-footer { background: var(--darkest); color: var(--text3); padding: 24px 16px; margin-top: auto; font-size: 12px; }
+    .footer-container { max-width: 1640px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+    .footer-left-brand { font-family: 'DM Serif Display', serif; font-size: 16px; color: var(--white); letter-spacing: 0.5px; }
+    .footer-copyright { font-size: 11.5px; color: #64748B; }
+    .footer-right-contact { display: flex; align-items: center; gap: 14px; }
+    .footer-link { color: var(--text3); text-decoration: none; transition: var(--transition); border-bottom: 1px dashed rgba(148,163,184,0.3); padding-bottom: 2px; }
+    .footer-link:hover { color: var(--white); border-bottom-color: var(--white); }
+
+    .modal-overlay { position: fixed; inset: 0; background: rgba(15,23,42,0.3); z-index: 200; display: flex; align-items: center; justify-content: center; padding: 20px; backdrop-filter: blur(4px); }
+    .modal-box { background: var(--white); border-radius: 12px; padding: 24px; width: 100%; max-width: 400px; border: 1px solid var(--border); box-shadow: 0 20px 25px -5px rgba(15,23,42,0.1); }
+    .modal-title { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 16px; }
+    .modal-input { width: 100%; border: 1px solid var(--border2); border-radius: 6px; padding: 9px 12px; font-size: 13px; font-family: 'DM Sans', sans-serif; color: var(--text); background: var(--bg); outline: none; margin-bottom: 14px; }
+    .modal-input:focus { border-color: var(--brown); }
+    .modal-select { width: 100%; border: 1px solid var(--border2); border-radius: 6px; padding: 9px 12px; font-size: 13px; font-family: 'DM Sans', sans-serif; color: var(--text); background: var(--bg); outline: none; margin-bottom: 14px; cursor: pointer; }
+    .modal-select:focus { border-color: var(--brown); }
+    .modal-btns { display: flex; gap: 8px; justify-content: flex-end; }
+    .btn-cancel { padding: 7px 16px; border-radius: 6px; border: 1px solid var(--border); background: transparent; color: var(--text2); font-size: 12px; cursor: pointer; }
+    .btn-confirm { padding: 7px 16px; border-radius: 6px; border: none; background: var(--brown); color: var(--white); font-size: 12px; cursor: pointer; font-weight: 500; }
+
+    .goal-type-badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-size: 9px;
+      font-weight: 600;
+      background: var(--bg3);
+      color: var(--text2);
+    }
+    .goal-type-badge.daily { background: #8B5CF6; color: white; }
+    .goal-type-badge.weekly { background: #3B82F6; color: white; }
+    .goal-type-badge.monthly { background: #10B981; color: white; }
+    .goal-type-badge.custom { background: #F59E0B; color: white; }
+
+    /* تحسينات للشاشات الصغيرة والموبايل */
+    @media (max-width: 992px) {
+      .special-days-section { grid-template-columns: 1fr; }
+      .banner-left { flex: 0 0 180px; min-width: 180px; }
+    }
+    @media (max-width: 768px) {
+      .app-shell { padding: 10px; }
+      .top-banner { flex-direction: column; align-items: stretch; gap: 10px; }
+      .banner-left { width: 100%; min-width: 0; flex: none; flex-direction: column; gap: 8px; }
+      .card-dark { padding: 16px 20px; min-height: 80px; justify-content: center; text-align: center; }
+      .title-logo-row { flex-direction: column; gap: 8px; text-align: center; }
+      .title-h1 { font-size: 20px; }
+      .banner-charts { flex-direction: column; width: 100%; flex: none; gap: 10px; }
+      .banner-chart-box { width: 100%; flex: none; }
+      .banner-stats { width: 100%; flex: none; min-width: 0; }
+      .bottom-row { grid-template-columns: 1fr; gap: 10px; }
+      table.tracker { min-width: 950px; }
+      .footer-container { flex-direction: column; text-align: center; gap: 12px; }
+      .ai-companion-bar { flex-direction: column; text-align: center; align-items: center; gap: 12px; padding: 16px; }
+      .quote-container-text { border-right: none; padding-right: 0; margin-right: 0; border-top: 1.5px solid var(--brown); padding-top: 12px; margin-top: 6px; text-align: center; width: 100%; }
+      .quote-body-content { font-size: 16px; }
+      .ai-text-container { font-size: 13px; text-align: center; width: 100%; }
+      .mood-grid-selector { grid-template-columns: repeat(5, 1fr) !important; gap: 4px !important; padding: 4px !important; }
+      .mood-opt-btn { padding: 6px 2px !important; font-size: 9px !important; }
+      .memories-grid { grid-template-columns: 1fr; }
+      .toast-container { left: 10px; right: 10px; top: 10px; }
+      .toast-item { font-size: 11px; padding: 8px 12px; justify-content: center; }
+      .counter-box { width: 100%; justify-content: center; }
+      .modal-box { max-width: 100%; margin: 10px; }
+    }
+    @media (max-width: 480px) {
+      .tracker-header { flex-direction: column; align-items: stretch; gap: 8px; text-align: center; }
+      .add-btn { width: 100%; padding: 8px; font-size: 12px; }
+      .card-dark { padding: 14px 16px; min-height: 70px; }
+      .title-h1 { font-size: 17px; }
+      .banner-chart-box .card-label { font-size: 8px; letter-spacing: 0.5px; }
+    }
+  </style>
+</head>
+<body>
+<div id="root"></div>
+
+<!-- زر التثبيت المدمج في التطبيق -->
+<div id="install-banner" style="display:none; position:fixed; bottom:0; left:0; right:0; z-index:999; background:var(--darkest); padding:12px 16px; box-shadow:0 -4px 12px rgba(0,0,0,0.2);">
+  <div style="max-width:1680px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;">
+    <div style="display:flex; align-items:center; gap:12px; color:white;">
+      <span style="font-size:24px;">📱</span>
+      <span style="font-size:13px; font-weight:500;">ثبّت التطبيق على شاشتك الرئيسية</span>
+    </div>
+    <div style="display:flex; gap:8px;">
+      <button id="install-btn" style="background:#8B5CF6; color:white; border:none; border-radius:8px; padding:8px 20px; font-size:13px; font-weight:600; cursor:pointer;">تثبيت</button>
+      <button id="close-install-btn" style="background:transparent; color:#94A3B8; border:none; border-radius:8px; padding:8px 12px; font-size:13px; cursor:pointer;">×</button>
+    </div>
+  </div>
+</div>
+
+<script>
+// زر التثبيت
+let deferredPrompt;
+const installBanner = document.getElementById('install-banner');
+const installBtn = document.getElementById('install-btn');
+const closeBtn = document.getElementById('close-install-btn');
+
+window.addEventListener('beforeinstallprompt', (e) => {
+  e.preventDefault();
+  deferredPrompt = e;
+  installBanner.style.display = 'block';
+});
+
+installBtn.addEventListener('click', async () => {
+  if (deferredPrompt) {
+    deferredPrompt.prompt();
+    const result = await deferredPrompt.userChoice;
+    if (result.outcome === 'accepted') {
+      installBanner.style.display = 'none';
+    }
+    deferredPrompt = null;
+  }
+});
+
+closeBtn.addEventListener('click', () => {
+  installBanner.style.display = 'none';
+});
+
+window.addEventListener('appinstalled', () => {
+  installBanner.style.display = 'none';
+});
+</script>
+
+<script type="text/babel">
+const { useState, useEffect, useRef, useCallback } = React;
+
+// --------------------- الثوابت ---------------------
+const BIRTHDAY = new Date(2026, 9, 18);
+const TODAY = new Date();
+TODAY.setHours(0,0,0,0);
+
+const diffTime = BIRTHDAY - TODAY;
+const DAYS_LEFT = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
+
+const generateDaysList = () => {
+  const list = [];
+  const start = new Date(TODAY);
+  const end = new Date(BIRTHDAY);
+  end.setDate(end.getDate() - 1);
+  let current = new Date(start);
+  while (current <= end) {
+    list.push(new Date(current));
+    current.setDate(current.getDate() + 1);
+  }
+  return list;
+};
+
+const DAYS_LIST = generateDaysList();
+const TOTAL_DAYS = DAYS_LIST.length;
+
+const getDateKey = (date) => {
+  const y = date.getFullYear();
+  const m = date.getMonth();
+  const d = date.getDate();
+  return `${y}-${m}-${d}`;
+};
+
+const isToday = (date) => {
+  const today = new Date();
+  return date.getFullYear() === today.getFullYear() &&
+         date.getMonth() === today.getMonth() &&
+         date.getDate() === today.getDate();
+};
+
+const getDaysInMonth = (date) => {
+  return new Date(date.getFullYear(), date.getMonth() + 1, 0).getDate();
+};
+
+const DAY_LABELS = ['ح','ن','ث','ر','خ','ج','س'];
+
+const GOAL_TYPES = {
+  DAILY: { label: 'كل يوم', daysPerWeek: 7, icon: '📅' },
+  SIX_DAYS: { label: '6 أيام/أسبوع', daysPerWeek: 6, icon: '📆' },
+  WEEKLY: { label: 'مرة/أسبوع', daysPerWeek: 1, icon: '📌' },
+  MONTHLY: { label: 'مرة/شهر', daysPerWeek: 0.25, icon: '🗓️' }
+};
+
+const INITIAL_HABITS_CONFIG = [
+  { name: 'جلسة عمل عميق', goalType: 'DAILY' },
+  { name: 'لياقة بدنية', goalType: 'SIX_DAYS' },
+  { name: 'تطوير مهارة', goalType: 'DAILY' },
+  { name: 'قراءة وتركيز', goalType: 'WEEKLY' }
+];
+
+const COMMERCIAL_ENCOURAGEMENTS = [
+  "رائع! خطوة قوية أخرى للأمام 🚀",
+  "إنجاز ممتاز، استمر في هذا الأداء! 🔥",
+  "الاستمرارية هي سر النجاح الحقيقي 💎",
+  "جرعة إنجاز مستحقة ونظيفة! كمل 🎯",
+  "تقدم مذهل! أنت تبني مستقبلك الآن ✨",
+  "يوم عظيم وإنجاز يتبعه إنجاز 🌟",
+  "رأس مالك الحقيقي هو التزامك اليومي 📈",
+  "أداء بريميوم! لا تتوقف الآن 👑"
+];
+
+const KNOWLEDGE_BASE = {
+  1: "اليوم 1: ابدأ حيث أنت. ركّز على أول عادة واجعل البداية سهلة.",
+  2: "اليوم 2: الأنظمة والروتينات أفضل من الأهداف الهلامية.",
+  3: "اليوم 3: الانعزال المؤقت من أجل العمل العميق هو الميزة التنافسية.",
+  4: "اليوم 4: 'قاعدة الدقائق الخمس' .. جرب 5 دقائق فقط.",
+  5: "اليوم 5: النجاح الحقيقي هو تكرار المهام اليومية.",
+  6: "اليوم 6: الصحة الجسدية والنوم المنتظم هما البنية التحتية.",
+  7: "اليوم 7: نهاية الأسبوع الأول. مراجعة الجدول والاحتفال.",
+  8: "اليوم 8: لا تكسر السلسلة أبداً.",
+  9: "اليوم 9: تخلص من المشتتات البصرية حولك.",
+  10: "اليوم 10: الجودة لا تأتي بمحض الصدفة.",
+  11: "اليوم 11: ابدأ يومك بأصعب مهمة.",
+  12: "اليوم 12: العادات الصغيرة تنمو بمركب الفائدة التراكمية.",
+  13: "اليوم 13: قلل الخيارات. اجعل العادات الجيدة سهلة.",
+  14: "اليوم 14: التعب مؤقت، لكن الفخر بتجاوز الكسل يدوم.",
+  15: "اليوم 15: منتصف الرحلة! حافظ على الرتم الإنتاجي.",
+  16: "اليوم 16: وثّق الرحلة. كتابة الأيام المميزة تمنح وعياً عميقاً.",
+  17: "اليوم 17: قل 'لا' لكل ما لا يخدم هدفك.",
+  18: "اليوم 18: عقلية التفكيك: قسم المشاكل الكبيرة لعادات صغيرة.",
+  19: "اليوم 19: الحركة تولد الطاقة. الكسل يزول بالبدء.",
+  20: "اليوم 20: لا تقارن البدايات بمواسم حصاد الآخرين.",
+  21: "اليوم 21: الالتزام 21 يوماً يحول السلوك إلى عادة.",
+  22: "اليوم 22: الإنتاجية ليست البقاء مشغولاً، بل إنجاز المهم الصحيح.",
+  23: "اليوم 23: التحكم في الصباح يعني التحكم في اليوم.",
+  24: "اليوم 24: إبعاد الهاتف يرفع الذكاء بنسبة 50%.",
+  25: "اليوم 25: إذا شعرت بالضغط، تذكر 'لماذا بدأت؟'",
+  26: "اليوم 26: العبقرية تكمن في البساطة.",
+  27: "اليوم 27: شارف الرحلة على الانتهاء. الأبطال يظهرون في الأمتار الأخيرة.",
+  28: "اليوم 28: لا تنتظر الظروف المثالية.",
+  29: "اليوم 29: راقب معدلات الالتزام في اللوحة.",
+  30: "اليوم 30: الاستمرارية الهادئة تتغلب على الموهبة.",
+  31: "اليوم 31: اكتملت الدورة! أنت جاهز للمستوى التالي."
+};
+
+// --------------------- دوال الحالة ---------------------
+function loadState() {
+  try {
+    const parsed = JSON.parse(localStorage.getItem('commercial_aura_state_final') || 'null');
+    if (parsed) return parsed;
+  } catch(_) {}
+  return { 
+    habits: [...INITIAL_HABITS_CONFIG], 
+    checked: {}, 
+    moods: {},
+    specialDays: [],
+    streak: 0
+  };
+}
+
+function saveState(s) {
+  try { localStorage.setItem('commercial_aura_state_final', JSON.stringify(s)); } catch(_) {}
+}
+
+// --------------------- المكونات ---------------------
+function HabitLogo({ size = 96 }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 420 590" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M165 31L331 31C348 31 359 41 349 57L235 186L302 186C314 186 322 196 312 208L112 555C100 571 83 558 92 542L161 310L99 310C87 310 79 300 89 288L165 31Z" fill="#8B5CF6"/>
+    </svg>
+  );
+}
+
+function useChart(id, config, deps) {
+  useEffect(() => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    const existing = Chart.getChart(id);
+    if (existing) existing.destroy();
+    const chart = new Chart(el, config);
+    return () => chart.destroy();
+  }, deps);
+}
+
+function App() {
+  const [state, setState] = useState(() => loadState());
+  const [showModal, setShowModal] = useState(false);
+  const [showEditModal, setShowEditModal] = useState(false);
+  
+  const [newName, setNewName] = useState('');
+  const [newGoalType, setNewGoalType] = useState('DAILY');
+  
+  const [editingIndex, setEditingIndex] = useState(-1);
+  const [editName, setEditName] = useState('');
+  const [editGoalType, setEditGoalType] = useState('DAILY');
+
+  const [toasts, setToasts] = useState([]);
+  const [moodTargetDay, setMoodTargetDay] = useState('today'); 
+  
+  const [journalDate, setJournalDate] = useState(new Date().toISOString().split('T')[0]);
+  const [journalStatus, setJournalStatus] = useState('');
+  const [journalSetup, setJournalSetup] = useState('');
+  const [journalText, setJournalText] = useState('');
+
+  const modalInputRef = useRef(null);
+  const editModalInputRef = useRef(null);
+  
+  const { habits, checked, moods, specialDays = [], streak = 0 } = state;
+
+  const calculateGoal = (goalType, date) => {
+    const type = GOAL_TYPES[goalType];
+    if (!type) return 0;
+    
+    const startDate = new Date(TODAY);
+    const currentDate = new Date(date);
+    const daysSinceStart = Math.floor((currentDate - startDate) / (1000 * 60 * 60 * 24)) + 1;
+    
+    if (goalType === 'MONTHLY') {
+      return Math.ceil(daysSinceStart / 30);
+    } else if (goalType === 'WEEKLY') {
+      return Math.ceil(daysSinceStart / 7);
+    } else {
+      const daysPerWeek = type.daysPerWeek;
+      const weeks = daysSinceStart / 7;
+      return Math.round(weeks * daysPerWeek);
+    }
+  };
+
+  const getHabitStats = (h) => {
+    let done = 0;
+    let totalGoal = 0;
+    
+    for (let i = 0; i < DAYS_LIST.length; i++) {
+      const d = DAYS_LIST[i];
+      if (isChecked(h.name, d)) {
+        done++;
+      }
+      const goalForDay = calculateGoal(h.goalType, d);
+      totalGoal = Math.max(totalGoal, goalForDay);
+    }
+    
+    const finalGoal = Math.max(totalGoal, 1);
+    const pct = Math.min(100, Math.round((done / finalGoal) * 100));
+    
+    return { 
+      goal: finalGoal, 
+      done: done, 
+      left: Math.max(0, finalGoal - done),
+      pct: pct
+    };
+  };
+
+  const isChecked = useCallback((hName, date) => {
+    const key = `${getDateKey(date)}::${hName}`;
+    return !!checked[key];
+  }, [checked]);
+
+  const toggle = useCallback((hName, date) => {
+    setState(prev => {
+      const key = `${getDateKey(date)}::${hName}`;
+      const c = { ...prev.checked };
+      let currentStreak = prev.streak || 0;
+      
+      if (c[key]) {
+        delete c[key];
+      } else {
+        c[key] = 1;
+        playPremiumCommercialSound();
+        const randomEncouragement = COMMERCIAL_ENCOURAGEMENTS[Math.floor(Math.random() * COMMERCIAL_ENCOURAGEMENTS.length)];
+        setToasts(t => [...t, { id: Date.now(), text: randomEncouragement }]);
+      }
+      
+      let streakCount = 0;
+      for (let i = 0; i < DAYS_LIST.length; i++) {
+        const d = DAYS_LIST[i];
+        let anyDone = false;
+        for (let h of habits) {
+          if (c[`${getDateKey(d)}::${h.name}`]) {
+            anyDone = true;
+            break;
+          }
+        }
+        if (anyDone) {
+          streakCount++;
+        } else {
+          if (isToday(d)) break;
+          if (i > 0) break;
+        }
+      }
+      
+      return { ...prev, checked: c, streak: streakCount };
+    });
+  }, [habits]);
+
+  function playPremiumCommercialSound() {
+    try {
+      const AudioContext = window.AudioContext || window.webkitAudioContext;
+      if (!AudioContext) return;
+      const ctx = new AudioContext();
+      const frequencies = [523.25, 659.25, 783.99, 1046.50]; 
+      
+      frequencies.forEach((freq, index) => {
+        const startTime = ctx.currentTime + (index * 0.03); 
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(freq, startTime);
+        gain.gain.setValueAtTime(0.05, startTime);
+        gain.gain.exponentialRampToValueAtTime(0.0001, startTime + 0.2);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(startTime);
+        osc.stop(startTime + 0.2);
+      });
+    } catch (e) { console.log("Audio render error", e); }
+  }
+
+  useEffect(() => saveState(state), [state]);
+
+  useEffect(() => {
+    if (showModal) setTimeout(() => modalInputRef.current?.focus(), 60);
+  }, [showModal]);
+
+  useEffect(() => {
+    if (showEditModal) setTimeout(() => editModalInputRef.current?.focus(), 60);
+  }, [showEditModal]);
+
+  useEffect(() => {
+    if (toasts.length > 0) {
+      const timer = setTimeout(() => {
+        setToasts(t => t.slice(1));
+      }, 2200);
+      return () => clearTimeout(timer);
+    }
+  }, [toasts]);
+
+  const addHabit = useCallback(() => {
+    const n = newName.trim();
+    if (!n || habits.some(h => h.name === n)) return;
+    setState(prev => ({ 
+      ...prev, 
+      habits: [...prev.habits, { name: n, goalType: newGoalType }] 
+    }));
+    setNewName(''); setNewGoalType('DAILY'); setShowModal(false);
+    setToasts(t => [...t, { id: Date.now(), text: `تم إضافة عادة "${n}" بنجاح 🎯` }]);
+  }, [newName, habits, newGoalType]);
+
+  const openEditModal = (idx) => {
+    const targetHabit = habits[idx];
+    setEditingIndex(idx);
+    setEditName(targetHabit.name);
+    setEditGoalType(targetHabit.goalType || 'DAILY');
+    setShowEditModal(true);
+  };
+
+  const saveEditedHabit = useCallback(() => {
+    const n = editName.trim();
+    if (!n || editingIndex === -1) return;
+    
+    setState(prev => {
+      const oldName = prev.habits[editingIndex].name;
+      const updatedHabits = [...prev.habits];
+      updatedHabits[editingIndex] = { name: n, goalType: editGoalType };
+      
+      const c = { ...prev.checked };
+      if (oldName !== n) {
+        Object.keys(c).forEach(k => {
+          if (k.includes(`::${oldName}`)) {
+            const newKey = k.replace(`::${oldName}`, `::${n}`);
+            c[newKey] = c[k];
+            delete c[k];
+          }
+        });
+      }
+      return { ...prev, habits: updatedHabits, checked: c };
+    });
+    
+    setEditingIndex(-1); setEditName(''); setShowEditModal(false);
+    setToasts(t => [...t, { id: Date.now(), text: "تم تحديث إعدادات العادة بنجاح ✏️" }]);
+  }, [editName, editGoalType, editingIndex]);
+
+  const removeHabit = useCallback((idx) => {
+    const h = habits[idx];
+    setState(prev => {
+      const c = { ...prev.checked };
+      Object.keys(c).forEach(k => { if (k.includes(`::${h.name}`)) delete c[k]; });
+      const hArr = [...prev.habits]; hArr.splice(idx, 1);
+      return { ...prev, habits: hArr, checked: c };
+    });
+  }, [habits]);
+
+  const setMoodValueForSelectedDay = useCallback((v) => {
+    let targetDate = new Date();
+    if (moodTargetDay === 'yesterday') {
+      targetDate.setDate(targetDate.getDate() - 1);
+    }
+    const moodKey = getDateKey(targetDate);
+    setState(prev => ({ ...prev, moods: { ...prev.moods, [moodKey]: v } }));
+    playPremiumCommercialSound();
+    
+    const dayLabelStr = moodTargetDay === 'today' ? "اليوم الحالي" : "اليوم السابق";
+    setToasts(t => [...t, { id: Date.now(), text: `تم تسجيل الحالة الفكرية لـ ${dayLabelStr} بنجاح 🧠` }]);
+  }, [moodTargetDay]);
+
+  const handleAddSpecialDay = (e) => {
+    e.preventDefault();
+    if (!journalDate || !journalStatus.trim() || !journalText.trim()) return;
+
+    const newSpecial = {
+      id: Date.now(),
+      date: journalDate,
+      status: journalStatus.trim(),
+      setup: journalSetup.trim(),
+      text: journalText.trim()
+    };
+
+    setState(prev => ({ ...prev, specialDays: [newSpecial, ...(prev.specialDays || [])] }));
+    setJournalStatus(''); setJournalSetup(''); setJournalText('');
+    setToasts(t => [...t, { id: Date.now(), text: "تم حفظ السجل التاريخي الفاخر للأيام الاستثنائية بنجاح 📜" }]);
+  };
+
+  const handleRemoveSpecialDay = (id) => {
+    setState(prev => ({ ...prev, specialDays: (prev.specialDays || []).filter(item => item.id !== id) }));
+  };
+
+  const getDayPct = (date) => {
+    if (!habits.length) return 0;
+    let done = 0;
+    for (let h of habits) {
+      if (isChecked(h.name, date)) done++;
+    }
+    return Math.round(done / habits.length * 100);
+  };
+
+  const overall = (() => {
+    let totalGoal = 0;
+    let totalDone = 0;
+    
+    for (let h of habits) {
+      const stats = getHabitStats(h);
+      totalGoal += stats.goal;
+      totalDone += stats.done;
+    }
+    
+    return { 
+      goal: totalGoal, 
+      done: totalDone, 
+      pct: totalGoal ? Math.min(100, Math.round(totalDone / totalGoal * 100)) : 0 
+    };
+  })();
+
+  const getAICompanionMessage = () => {
+    if (overall.pct === 0) return "مرحباً بك! حدد أولى عاداتك اليوم لتفعيل مصفوفة التحكم وتوليد نسب الالتزام المباشرة.";
+    if (overall.pct < 30) return "بداية جيدة.. التكرار اليومي البسيط هو الحجر الأساس لبناء الإنتاجية القاسية والالتزام العالي.";
+    if (overall.pct < 70) return "أداء ممتاز! ريتم متزن ومعدلات التزام متصاعدة تعزز قوة الانضباط والتركيز هذا الشهر.";
+    return "مستويات استثنائية! لقد تخطيت المعدلات الطبيعية، أنت تعيش الآن في أعلى درجات الكفاءة والإنتاجية العميقة!";
+  };
+
+  const dailyData = DAYS_LIST.map(d => getDayPct(d));
+  
+  const weeks = [];
+  for (let i = 0; i < DAYS_LIST.length; i += 7) {
+    const weekDays = DAYS_LIST.slice(i, i + 7);
+    weeks.push(weekDays);
+  }
+  
+  const weeklyData = weeks.map(w => {
+    let total = 0;
+    let count = 0;
+    for (let d of w) {
+      for (let h of habits) {
+        if (isChecked(h.name, d)) total++;
+        count++;
+      }
+    }
+    return count ? Math.round(total / count * 100) : 0;
+  });
+
+  useChart('dailyChart', {
+    type: 'bar',
+    data: {
+      labels: DAYS_LIST.map((d, i) => i + 1),
+      datasets: [{
+        data: dailyData,
+        backgroundColor: dailyData.map((v, i) => isToday(DAYS_LIST[i]) ? '#4C1D95' : '#8B5CF6'),
+        borderRadius: 3,
+      }],
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      plugins: { legend: {display:false} },
+      scales: {
+        x: { grid:{display:false}, ticks:{font:{size:8}, color:'#94A3B8', maxTicksLimit: 20} },
+        y: { min:0, max:100, ticks:{font:{size:8}, color:'#94A3B8'} },
+      },
+    },
+  }, [dailyData.join(','), DAYS_LIST.length]);
+
+  useChart('weeklyChart', {
+    type: 'bar',
+    data: {
+      labels: weeks.map((_, i) => `أسبوع ${i+1}`),
+      datasets: [{ data: weeklyData, backgroundColor: '#7C3AED', borderRadius: 4 }],
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      plugins: { legend:{display:false} },
+      scales: {
+        x: { grid:{display:false}, ticks:{font:{size:9}, color:'#94A3B8'} },
+        y: { min:0, max:100, ticks:{font:{size:8}, color:'#94A3B8'} },
+      },
+    },
+  }, [weeklyData.join(','), habits.length]);
+
+  useChart('donutChart', {
+    type: 'doughnut',
+    data: {
+      datasets: [{ data: [overall.pct, 100 - overall.pct], backgroundColor: ['#8B5CF6','#E2E8F0'], borderWidth: 0, cutout: '76%' }],
+    },
+    options: { responsive: false, plugins: { legend:{display:false}, tooltip:{enabled:false} } },
+  }, [overall.pct]);
+
+  const moodData = DAYS_LIST.map(d => moods[getDateKey(d)] ?? null);
+  
+  const getComputedActiveMood = () => {
+    let targetDate = new Date();
+    if (moodTargetDay === 'yesterday') {
+      targetDate.setDate(targetDate.getDate() - 1);
+    }
+    return moods[getDateKey(targetDate)] ?? null;
+  };
+  const currentTodayMood = getComputedActiveMood();
+
+  useChart('moodChart', {
+    type: 'line',
+    data: {
+      labels: DAYS_LIST.map((_, i) => i + 1),
+      datasets: [{
+        data: moodData,
+        borderColor: '#8B5CF6',
+        backgroundColor: 'rgba(139,92,246,0.04)',
+        fill: true, tension: 0.3, pointRadius: 3, pointBackgroundColor: '#7C3AED', spanGaps: true,
+      }],
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      plugins: { legend: { display: false } },
+      scales: {
+        x: { grid: {display:false}, ticks: { font:{size:8}, color:'#94A3B8', maxTicksLimit: 20 } },
+        y: { min: 1, max: 5, stepSize:1, ticks: { font:{size:10}, callback: v => (['','😞','😐','🙂','😊','😄'][v] || v) } },
+      },
+    },
+  }, [JSON.stringify(moodData), DAYS_LIST.length]);
+
+  const top10 = [...habits].map(h => ({ 
+    h: h.name, 
+    pct: getHabitStats(h).pct,
+    goalType: h.goalType || 'DAILY'
+  })).sort((a,b) => b.pct - a.pct).slice(0, 10);
+  
+  const todayIndex = DAYS_LIST.findIndex(d => isToday(d));
+  const dayNumber = todayIndex >= 0 ? todayIndex + 1 : 1;
+  const premiumDailyAdvice = KNOWLEDGE_BASE[dayNumber] || KNOWLEDGE_BASE[1];
+
+  const daysLeftDisplay = DAYS_LEFT > 0 ? DAYS_LEFT : 0;
+
+  const getGoalTypeLabel = (type) => {
+    return GOAL_TYPES[type]?.label || type;
+  };
+
+  const getGoalTypeClass = (type) => {
+    if (type === 'DAILY' || type === 'SIX_DAYS') return 'daily';
+    if (type === 'WEEKLY') return 'weekly';
+    if (type === 'MONTHLY') return 'monthly';
+    return 'custom';
+  };
+
+  const getGoalTypeIcon = (type) => {
+    return GOAL_TYPES[type]?.icon || '🎯';
+  };
+
+  return (
+    <>
+      <div className="toast-container">
+        {toasts.map(t => (
+          <div key={t.id} className="toast-item">
+            <span>✨</span> {t.text}
+          </div>
+        ))}
+      </div>
+
+      <div className="app-shell">
+        <div className="top-banner">
+          <div className="banner-left">
+            <div className="card-dark">
+              <div className="title-logo-row">
+                <HabitLogo size={70}/>
+                <h1 className="title-h1">AURA<br/>HABIT<br/>MATRIX</h1>
+              </div>
+            </div>
+          </div>
+
+          <div className="banner-charts">
+            <div className="banner-chart-box card">
+              <div className="card-label">أداء الأيام</div>
+              <div className="chart-canvas-wrap">
+                <canvas id="dailyChart"></canvas>
+              </div>
+            </div>
+            <div className="banner-chart-box card">
+              <div className="card-label">أداء الأسابيع</div>
+              <div className="chart-canvas-wrap">
+                <canvas id="weeklyChart"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <div className="banner-stats card">
+            <div className="card-label">نظام الأداء</div>
+            <div className="stat-row"><span className="stat-label">إجمالي الإنجازات</span><span className="stat-val">{overall.done}</span></div>
+            <div className="stat-row">
+              <span className="stat-label" style={{fontWeight:'600', color:'var(--dark)'}}>🔥 السلسلة الحالية</span>
+              <span className="stat-val" style={{color:'var(--darker)', fontWeight:'700'}}>{streak} يوم</span>
+            </div>
+            <div className="stat-row" style={{borderBottom:'none'}}>
+              <span className="stat-label">نسبة الالتزام</span><span className="stat-val" style={{color:'var(--brown)'}}>{overall.pct}%</span>
+            </div>
+            <div className="donut-wrap">
+              <canvas id="donutChart" width="75" height="75"></canvas>
+              <div className="donut-center">{overall.pct}%</div>
+            </div>
+          </div>
+        </div>
+
+        <div className="ai-companion-bar">
+          <div className="ai-avatar">⚡</div>
+          
+          <div className="ai-text-container">
+            <strong>دليل المسار:</strong> {getAICompanionMessage()}
+          </div>
+
+          <div className="counter-box">
+            <span>{daysLeftDisplay}</span>
+            <small>يوم متبقي لعيد ميلادك 🎂</small>
+          </div>
+          
+          <div className="quote-container-text">
+            <span className="quote-label-title">نصيحة اليوم</span>
+            <span className="quote-body-content">
+              {premiumDailyAdvice}
+            </span>
+          </div>
+        </div>
+
+        <div className="main-section">
+          <div className="tracker-card">
+            <div className="tracker-header">
+              <span className="tracker-header-label">📊 مصفوفة العادات — من {TODAY.toLocaleDateString('ar-EG')} إلى 17/10/2026</span>
+              <button className="add-btn" onClick={()=>{setNewName('');setNewGoalType('DAILY');setShowModal(true);}}>+ إضافة عادة جديدة</button>
+            </div>
+            <div className="table-scroll-wrap">
+              <table className="tracker">
+                <thead>
+                  <tr>
+                    <th className="week-th" style={{minWidth:220}}></th>
+                    {weeks.map((w, wi) => (
+                      <th key={wi} className="week-th week-start-left" colSpan={w.length}>الأسبوع {wi+1}</th>
+                    ))}
+                    <th className="week-th" colSpan={3}>التحليل</th>
+                  </tr>
+                  <tr>
+                    <th style={{fontSize:'10px',color:'var(--text3)',minWidth:220}}>العادات الأساسية</th>
+                    {DAYS_LIST.map((d, di) => {
+                      const today = isToday(d);
+                      return (
+                        <th key={di} className={`${di % 7 === 0 ? 'week-start-left' : ''} ${today ? 'today-highlight' : ''}`}>
+                          <span style={{display:'block',fontSize:'8.5px',color:'var(--text3)'}}>{DAY_LABELS[d.getDay()]}</span>
+                          <span style={{display:'block',fontSize:'10px'}}>{d.getDate()}</span>
+                        </th>
+                      );
+                    })}
+                    <th>الهدف</th>
+                    <th>تم</th>
+                    <th>%</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {habits.map((h, hi) => {
+                    const s = getHabitStats(h);
+                    const goalTypeLabel = getGoalTypeLabel(h.goalType || 'DAILY');
+                    const goalTypeClass = getGoalTypeClass(h.goalType || 'DAILY');
+                    const goalIcon = getGoalTypeIcon(h.goalType || 'DAILY');
+                    return (
+                      <tr key={h.name}>
+                        <td className="sticky-col">
+                          <div className="habit-name-inner">
+                            <span className="habit-name-text" title={h.name}>{h.name}</span>
+                            <span className={`goal-type-badge ${goalTypeClass}`}>
+                              {goalIcon} {goalTypeLabel}
+                            </span>
+                            <div className="habit-actions-wrap">
+                              <button className="action-icon-btn edit-btn" title="تعديل" onClick={()=>openEditModal(hi)}>✏️</button>
+                              <button className="action-icon-btn del-btn" title="حذف" onClick={()=>removeHabit(hi)}>×</button>
+                            </div>
+                          </div>
+                        </td>
+                        {DAYS_LIST.map((d, di) => {
+                          const ck = isChecked(h.name, d);
+                          const today = isToday(d);
+                          return (
+                            <td key={di} className={`${di % 7 === 0 ? 'week-start-left' : ''} ${today ? 'today-highlight' : ''}`}>
+                              <div className={`cb${ck?' checked':''}`} onClick={()=>toggle(h.name,d)} />
+                            </td>
+                          );
+                        })}
+                        <td style={{fontWeight:500, color:'var(--text2)'}}>{s.goal}</td>
+                        <td style={{fontWeight:600}}>{s.done}</td>
+                        <td style={{color:'var(--brown)', fontWeight:'600'}}>{s.pct}%</td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div className="bottom-row">
+          <div className="mood-section card">
+            <div style={{display:'flex', justifyContent:'space-between', alignItems:'flex-start', flexWrap:'wrap', gap:'8px'}}>
+              <div style={{flex:'1 1 300px'}}>
+                <div className="card-label" style={{marginBottom: '2px'}}>🧠 أرشيف الحالة الذهنية</div>
+                <p style={{fontSize:'11px', color:'var(--text2)'}}>
+                  سجل حالتك المزاجية لليوم الحالي أو السابق.
+                </p>
+              </div>
+              
+              <div className="mood-target-selector">
+                <button className={`mood-target-btn ${moodTargetDay === 'today' ? 'active' : ''}`} onClick={()=>setMoodTargetDay('today')}>اليوم</button>
+                <button className={`mood-target-btn ${moodTargetDay === 'yesterday' ? 'active' : ''}`} onClick={()=>setMoodTargetDay('yesterday')}>الأمس</button>
+              </div>
+            </div>
+
+            <div className="mood-grid-selector">
+              {[
+                {val:1, label:'😞 سيء'},
+                {val:2, label:'😐 عادي'},
+                {val:3, label:'🙂 جيد'},
+                {val:4, label:'😊 ممتاز'},
+                {val:5, label:'😄 رائع'}
+              ].map(m => (
+                <button key={m.val} 
+                  className={`mood-opt-btn ${currentTodayMood === m.val ? 'active' : ''}`}
+                  onClick={()=>setMoodValueForSelectedDay(m.val)}>
+                  <span style={{fontSize:'16px'}}>{m.label.split(' ')[0]}</span>
+                  <span style={{fontWeight:500}}>{m.label.split(' ')[1]}</span>
+                </button>
+              ))}
+            </div>
+
+            <div className="mood-chart-wrap">
+              <canvas id="moodChart"></canvas>
+            </div>
+          </div>
+
+          <div className="top10-card">
+            <div className="card-label">أعلى العادات أداءً</div>
+            <div style={{marginTop:'10px'}}>
+              {top10.map((item, idx) => (
+                <div key={item.h} className="top10-row">
+                  <span className="rank-num">{`0${idx+1}`.slice(-2)}</span>
+                  <div style={{flex:1, minWidth:0}}>
+                    <div className="top10-name" title={item.h}>
+                      {item.h}
+                      <span style={{fontSize:'8px', color:'var(--text3)', marginRight:'4px'}}>
+                        {getGoalTypeIcon(item.goalType)}
+                      </span>
+                    </div>
+                    <div className="top10-mini-bar"><div className="top10-mini-fill" style={{width:`${item.pct}%`}}/></div>
+                  </div>
+                  <span className="top10-pct">{item.pct}%</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        <div className="card-label" style={{marginTop:'24px', fontSize:'11px', color:'var(--dark)', fontWeight:'600'}}>⭐ أرشيف السجلات الاستثنائية</div>
+        <div className="special-days-section">
+          <form className="journal-form" onSubmit={handleAddSpecialDay}>
+            <div className="form-input-box">
+              <label>تاريخ السجل</label>
+              <input type="date" value={journalDate} onChange={e=>setJournalDate(e.target.value)} required/>
+            </div>
+            <div className="form-input-box">
+              <label>حالة اليوم</label>
+              <input type="text" placeholder="مثال: تركيز عميق" value={journalStatus} onChange={e=>setJournalStatus(e.target.value)} required/>
+            </div>
+            <div className="form-input-box">
+              <label>مفاتيح النجاح</label>
+              <input type="text" placeholder="مثال: عمل 4 ساعات متواصلة" value={journalSetup} onChange={e=>setJournalSetup(e.target.value)}/>
+            </div>
+            <div className="form-input-box">
+              <label>التفاصيل</label>
+              <textarea placeholder="سجل التفاصيل هنا..." value={journalText} onChange={e=>setJournalText(e.target.value)} required></textarea>
+            </div>
+            <button type="submit" className="submit-journal-btn">✨ حفظ في الأرشيف</button>
+          </form>
+
+          <div className="memories-grid">
+            {specialDays.length === 0 ? (
+              <div style={{gridColumn:'1/-1', textAlign:'center', color:'var(--text3)', padding:'40px 10px', background:'var(--white)', border:'1px dashed var(--border)', borderRadius:'12px'}}>
+                <span style={{fontSize:'24px', display:'block', marginBottom:'8px'}}>📜</span>
+                لا توجد سجلات محفوظة.
+              </div>
+            ) : (
+              specialDays.map(item => (
+                <div key={item.id} className="memory-card">
+                  <button className="del-mem-btn" onClick={()=>handleRemoveSpecialDay(item.id)}>×</button>
+                  <div className="memory-date-badge">📅 {item.date}</div>
+                  <div className="memory-status">✨ {item.status}</div>
+                  {item.setup && <div className="memory-setup">⚙️ {item.setup}</div>}
+                  <div className="memory-text">" {item.text} "</div>
+                </div>
+              ))
+            )}
+          </div>
+        </div>
+
+        {/* مودال إضافة عادة */}
+        {showModal && (
+          <div className="modal-overlay" onClick={()=>setShowModal(false)}>
+            <div className="modal-box" onClick={e=>e.stopPropagation()}>
+              <div className="modal-title">إضافة عادة جديدة</div>
+              <div style={{marginBottom:'10px'}}>
+                <label style={{fontSize:'10px', fontWeight:600, color:'var(--text2)', display:'block', marginBottom:'4px'}}>اسم العادة</label>
+                <input ref={modalInputRef} type="text" className="modal-input" style={{marginBottom:0}} placeholder="مثال: تأمل" value={newName} onChange={e=>setNewName(e.target.value)} onKeyDown={e=>e.key==='Enter'&&addHabit()}/>
+              </div>
+              <div style={{marginBottom:'16px'}}>
+                <label style={{fontSize:'10px', fontWeight:600, color:'var(--text2)', display:'block', marginBottom:'4px'}}>نوع الهدف</label>
+                <select className="modal-select" value={newGoalType} onChange={e=>setNewGoalType(e.target.value)}>
+                  <option value="DAILY">📅 كل يوم (7 أيام/أسبوع)</option>
+                  <option value="SIX_DAYS">📆 6 أيام في الأسبوع</option>
+                  <option value="WEEKLY">📌 مرة في الأسبوع</option>
+                  <option value="MONTHLY">🗓️ مرة في الشهر</option>
+                </select>
+                <div style={{fontSize:'10px', color:'var(--text3)', marginTop:'4px'}}>
+                  اختر تكرار العادة المطلوب وسيتم حساب الهدف تلقائياً
+                </div>
+              </div>
+              <div className="modal-btns">
+                <button className="btn-cancel" onClick={()=>setShowModal(false)}>إلغاء</button>
+                <button className="btn-confirm" onClick={addHabit}>إضافة</button>
+              </div>
+            </div>
+          </div>
+        )}
+
+        {/* مودال تعديل عادة */}
+        {showEditModal && (
+          <div className="modal-overlay" onClick={()=>setShowEditModal(false)}>
+            <div className="modal-box" onClick={e=>e.stopPropagation()}>
+              <div className="modal-title">تعديل العادة</div>
+              <div style={{marginBottom:'10px'}}>
+                <label style={{fontSize:'10px', fontWeight:600, color:'var(--text2)', display:'block', marginBottom:'4px'}}>اسم العادة</label>
+                <input ref={editModalInputRef} type="text" className="modal-input" style={{marginBottom:0}} value={editName} onChange={e=>setEditName(e.target.value)} onKeyDown={e=>e.key==='Enter'&&saveEditedHabit()}/>
+              </div>
+              <div style={{marginBottom:'16px'}}>
+                <label style={{fontSize:'10px', fontWeight:600, color:'var(--text2)', display:'block', marginBottom:'4px'}}>نوع الهدف</label>
+                <select className="modal-select" value={editGoalType} onChange={e=>setEditGoalType(e.target.value)}>
+                  <option value="DAILY">📅 كل يوم (7 أيام/أسبوع)</option>
+                  <option value="SIX_DAYS">📆 6 أيام في الأسبوع</option>
+                  <option value="WEEKLY">📌 مرة في الأسبوع</option>
+                  <option value="MONTHLY">🗓️ مرة في الشهر</option>
+                </select>
+                <div style={{fontSize:'10px', color:'var(--text3)', marginTop:'4px'}}>
+                  سيتم إعادة حساب الهدف تلقائياً حسب التكرار الجديد
+                </div>
+              </div>
+              <div className="modal-btns">
+                <button className="btn-cancel" onClick={()=>setShowEditModal(false)}>إلغاء</button>
+                <button className="btn-confirm" onClick={saveEditedHabit}>حفظ</button>
+              </div>
+            </div>
+          </div>
+        )}
+      </div>
+
+      <footer className="premium-footer">
+        <div className="footer-container">
+          <div className="footer-left-brand">AURA HABIT MATRIX</div>
+          <div className="footer-copyright">&copy; 2026. Designed &amp; Engineered by <strong>Ebram Naroz Mosad Makar</strong>. All Rights Reserved.</div>
+          <div className="footer-right-contact">
+            <span style={{fontSize:'11px', color:'#64748B'}}>تواصل:</span>
+            <a href="mailto:abramnarwzm@gmail.com" className="footer-link">abramnarwzm@gmail.com</a>
+          </div>
+        </div>
+      </footer>
+    </>
+  );
+}
+
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(<App />);
+</script>
+</body>
+</html>
